@@ -1,0 +1,21 @@
+{
+  "overview": "A Flappy Bird-style game where you pilot an eagle through city skyscrapers. Tap or press spacebar to flap and navigate through gaps between buildings against a detailed city skyline backdrop.",
+  "features": [
+    "Eagle player character with flapping animation",
+    "City skyline background with parallax scrolling",
+    "Building obstacles with varied heights and window details",
+    "Score tracking and high score display",
+    "Start, gameplay, and game-over screens",
+    "Works on both desktop and touch devices"
+  ],
+  "category": "game",
+  "tags": [
+    "game",
+    "flappy-bird",
+    "eagle",
+    "city",
+    "canvas",
+    "arcade"
+  ],
+  "last_updated": "2026-04-17T03:10:28.925Z"
+}

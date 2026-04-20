@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Bricolage Grotesque";
+    --font-body: "DM Sans";
+    --font-mono: "Geist Mono";
+    --radius: 0.625rem;
+
+    --background: 0.12 0 0;
+    --foreground: 0.92 0 0;
+    --card: 0.18 0 0;
+    --card-foreground: 0.92 0 0;
+    --popover: 0.15 0 0;
+    --popover-foreground: 0.92 0 0;
+
+    --primary: 0.64 0.19 40;
+    --primary-foreground: 0.12 0 0;
+
+    --secondary: 0.42 0.15 258;
+    --secondary-foreground: 0.92 0 0;
+    --muted: 0.28 0 0;
+    --muted-foreground: 0.62 0 0;
+
+    --accent: 0.64 0.19 40;
+    --accent-foreground: 0.12 0 0;
+
+    --destructive: 0.57 0.24 28;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.25 0 0;
+    --input: 0.22 0 0;
+    --ring: 0.64 0.19 40;
+
+    --chart-1: 0.64 0.19 40;
+    --chart-2: 0.58 0.22 145;
+    --chart-3: 0.65 0.18 256;
+    --chart-4: 0.52 0.2 28;
+    --chart-5: 0.7 0.18 72;
+
+    --sidebar: 0.18 0 0;
+    --sidebar-foreground: 0.92 0 0;
+    --sidebar-primary: 0.64 0.19 40;
+    --sidebar-primary-foreground: 0.12 0 0;
+    --sidebar-accent: 0.28 0 0;
+    --sidebar-accent-foreground: 0.85 0 0;
+    --sidebar-border: 0.25 0 0;
+    --sidebar-ring: 0.64 0.19 40;
+  }
+
+  .dark {
+    --background: 0.12 0 0;
+    --foreground: 0.92 0 0;
+    --card: 0.18 0 0;
+    --card-foreground: 0.92 0 0;
+    --popover: 0.15 0 0;
+    --popover-foreground: 0.92 0 0;
+
+    --primary: 0.64 0.19 40;
+    --primary-foreground: 0.12 0 0;
+
+    --secondary: 0.42 0.15 258;
+    --secondary-foreground: 0.92 0 0;
+    --muted: 0.28 0 0;
+    --muted-foreground: 0.62 0 0;
+
+    --accent: 0.64 0.19 40;
+    --accent-foreground: 0.12 0 0;
+
+    --destructive: 0.57 0.24 28;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.25 0 0;
+    --input: 0.22 0 0;
+    --ring: 0.64 0.19 40;
+
+    --chart-1: 0.64 0.19 40;
+    --chart-2: 0.58 0.22 145;
+    --chart-3: 0.65 0.18 256;
+    --chart-4: 0.52 0.2 28;
+    --chart-5: 0.7 0.18 72;
+
+    --sidebar: 0.18 0 0;
+    --sidebar-foreground: 0.92 0 0;
+    --sidebar-primary: 0.64 0.19 40;
+    --sidebar-primary-foreground: 0.12 0 0;
+    --sidebar-accent: 0.28 0 0;
+    --sidebar-accent-foreground: 0.85 0 0;
+    --sidebar-border: 0.25 0 0;
+    --sidebar-ring: 0.64 0.19 40;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("/assets/fonts/GeistMono.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .arcade-score {
+    @apply font-display text-4xl font-bold text-accent;
+  }
+
+  .game-over-title {
+    @apply font-display text-5xl font-bold text-foreground;
+  }
+
+  .game-button {
+    @apply px-6 py-3 rounded-full bg-accent text-accent-foreground font-display font-bold text-lg transition-smooth hover:opacity-90;
+  }
+
+  .eagle-glow {
+    filter: drop-shadow(0 0 8px oklch(var(--accent) / 0.4));
+  }
+}
